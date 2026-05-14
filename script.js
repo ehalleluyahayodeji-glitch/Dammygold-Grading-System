@@ -25,5 +25,6 @@ function calculateGrade () {
         result.innerHTML = studentMat + ": Fail"
         quote.innerHTML = "Omo… this result need serious motivational speaker 🎤😂 But relax, champions don fail before too"
     } else 
-        result.innerHTML = "Invalid StudentId"
+        result.innerHTML = "Invalid CGPA"
+        quote.innerHTML = "Please enter a valid CGPA between 0.00 and 5.00"
 }
